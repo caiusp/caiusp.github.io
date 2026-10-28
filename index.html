@@ -3,241 +3,405 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Caius — Sviluppatore Software & Tecnologo</title>
-  <meta name="description" content="Portfolio di Caius: Sviluppatore software con solida esperienza web (JS, PHP) ed enterprise (SAP). Progetti reali, SEO, passione per lo sport, DIY, finanza e AI.">
+  <title>CaiusOS — Portfolio Personale</title>
+  <meta name="description" content="Sistema Operativo personale di Caius: Sviluppatore Software Senior (Web JS/PHP + Enterprise SAP), maestro di beach volley, maker e appassionato tech.">
   <meta name="author" content="Caius">
-  <meta name="theme-color" content="#101216">
+  <meta name="theme-color" content="#181a20">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="desktop-environment">
 
-  <!-- Barra di Navigazione Superiore -->
-  <header class="site-header">
-    <div class="nav-container">
-      <a href="#home" class="logo">
-        <span class="logo-mark">C</span>
-        <span class="logo-text">caiusp<span>.dev</span></span>
-      </a>
-      
-      <nav class="nav-menu">
-        <a href="#percorso" class="nav-item">Percorso</a>
-        <a href="#progetti" class="nav-item">Progetti</a>
-        <a href="#passioni" class="nav-item">Oltre il codice</a>
-        <a href="#contatti" class="nav-item nav-item-cta">Due chiacchiere?</a>
-      </nav>
+  <!-- =======================================================================
+       AREA DESKTOP (ICONE E FINESTRE)
+       ======================================================================= -->
+  <div id="desktop" class="desktop-workspace">
+    
+    <!-- ICONE SUL DESKTOP -->
+    <div class="desktop-icons-container">
+      <div class="desktop-icon" data-window-target="win-bio">
+        <div class="icon-graphic icon-doc">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+            <polyline points="10 9 9 9 8 9"></polyline>
+          </svg>
+        </div>
+        <span class="icon-label">Chi_Sono.txt</span>
+      </div>
+
+      <div class="desktop-icon" data-window-target="win-percorso">
+        <div class="icon-graphic icon-folder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <span class="icon-label">Percorso_e_Lavoro</span>
+      </div>
+
+      <div class="desktop-icon" data-window-target="win-progetti">
+        <div class="icon-graphic icon-web">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </div>
+        <span class="icon-label">Progetto_Zunarelli.app</span>
+      </div>
+
+      <div class="desktop-icon" data-window-target="win-passioni">
+        <div class="icon-graphic icon-heart">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </div>
+        <span class="icon-label">Oltre_il_Codice</span>
+      </div>
+
+      <div class="desktop-icon" data-window-target="win-contatti">
+        <div class="icon-graphic icon-mail">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <span class="icon-label">Due_Chiacchiere.msg</span>
+      </div>
+
+      <div class="desktop-icon" data-window-target="win-trash">
+        <div class="icon-graphic icon-trash">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polyline points="3 6 5 6 21 6"></polyline>
+            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+          </svg>
+        </div>
+        <span class="icon-label">Cestino</span>
+      </div>
     </div>
-  </header>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section id="home" class="hero-section">
-      <div class="content-container">
-        <div class="status-badge">
-          <span class="status-dot"></span>
-          <span>Disponibile per collaborazioni &bull; Italia / Remoto</span>
+    <!-- =====================================================================
+         FINESTRA 1: CHI SONO (BIO)
+         ===================================================================== -->
+    <div id="win-bio" class="os-window active-window" style="top: 36px; left: 160px; width: 620px;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">📄</span>
+          <span class="window-title-text">Chi_Sono.txt — Notepad</span>
         </div>
-
-        <h1 class="hero-title">
-          Ciao, sono Caius. <br>
-          Sviluppo software con <span class="highlight">pragmatismo</span>, <span class="highlight">metodo</span> e cura per il risultato.
-        </h1>
-
-        <p class="hero-lead">
-          Unisco la flessibilità dello <strong>sviluppo web moderno (JavaScript, PHP)</strong> alla solidità richiesta dai <strong>sistemi enterprise (SAP)</strong> su cui lavoro quotidianamente da tre anni. Fuori dal terminale sono maestro di beach volley, appassionato di finanza, crypto, progetti fai-da-te e nuove frontiere dell'AI.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#contatti" class="btn btn-primary">Parliamo del tuo progetto</a>
-          <a href="#progetti" class="btn btn-ghost">Vedi i lavori svolti &darr;</a>
+        <!-- Pulsanti di controllo finestra in alto a destra -->
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
         </div>
       </div>
-    </section>
-
-    <!-- IL MIO PERCORSO -->
-    <section id="percorso" class="section-block">
-      <div class="content-container">
-        <div class="section-tag">01 // IL MIO PERCORSO</div>
-        <h2 class="section-title">Tecnologia, metodo e concretezza</h2>
-        
-        <div class="story-grid">
-          <div class="story-card">
-            <div class="card-icon">⚡</div>
-            <h3>L'anima Web: Backend &amp; Frontend</h3>
-            <p>
-              Ho costruito la mia esperienza nello sviluppo web full-stack lavorando su architetture modulari in <strong>PHP</strong> e interfacce reattive in <strong>JavaScript</strong>. Mi piace creare software rapido, con codice pulito, database ottimizzati e zero sovrastrutture inutili.
-            </p>
-          </div>
-
-          <div class="story-card">
-            <div class="card-icon">🏢</div>
-            <h3>I Sistemi Enterprise: L'esperienza SAP</h3>
-            <p>
-              Negli ultimi 3 anni il mio focus principale è stato l'ecosistema <strong>SAP</strong>. Lavorare su piattaforme mission-critical mi ha insegnato il valore dell'affidabilità assoluta del dato, della sicurezza e della gestione di processi aziendali su larga scala.
-            </p>
-          </div>
-
-          <div class="story-card">
-            <div class="card-icon">🎯</div>
-            <h3>Il Punto d'Incontro</h3>
-            <p>
-              La mia forza è fare da <strong>ponte tra due mondi</strong> che spesso non si parlano: la velocità di rilascio e la cura dell'esperienza utente del web contemporaneo, integrata con la solidità e la complessità dei gestionali aziendali.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROGETTI & CASI STUDIO -->
-    <section id="progetti" class="section-block section-alt">
-      <div class="content-container">
-        <div class="section-tag">02 // CASI STUDIO &amp; LAVORI</div>
-        <h2 class="section-title">Progetti realizzati sul campo</h2>
-        <p class="section-subtitle">
-          Non semplici demo, ma soluzioni complete realizzate per professionisti e aziende, con focus su usabilità, prestazioni e visibilità organica.
-        </p>
-
-        <div class="case-study-featured">
-          <div class="case-badge">PROGETTO REALE &bull; SVILUPPO &amp; SEO</div>
-          <div class="case-header">
+      <div class="window-body">
+        <div class="bio-intro-box">
+          <div class="user-avatar-tag">
+            <span class="avatar-initials">CP</span>
             <div>
-              <h3 class="case-title">Studio Nutrizionale Dott.ssa Letizia Zunarelli</h3>
-              <p class="case-client">Biologa Nutrizionista &bull; Bologna, Valsamoggia, Vignola</p>
-            </div>
-            <a href="https://letiziazunarelli.it/#home" target="_blank" rel="noopener noreferrer" class="case-link-btn">
-              Visita il sito live &nearr;
-            </a>
-          </div>
-
-          <p class="case-desc">
-            Ho progettato e sviluppato da zero la presenza digitale dello studio, con l'obiettivo di trasmettere empatia e professionalità, garantendo al contempo un posizionamento organico di rilievo nelle ricerche locali.
-          </p>
-
-          <div class="case-highlights-grid">
-            <div class="highlight-item">
-              <span class="highlight-k">Sviluppo da Zero</span>
-              <span class="highlight-v">Architettura leggera, responsive e focalizzata sulla conversione e sul contatto diretto con i pazienti.</span>
-            </div>
-            <div class="highlight-item">
-              <span class="highlight-k">SEO &amp; Posizionamento Locale</span>
-              <span class="highlight-v">Ottimizzazione strutturale per le ricerche territoriali (Bologna, Vignola, Valsamoggia), schede Google Business e metadati schema.org.</span>
-            </div>
-            <div class="highlight-item">
-              <span class="highlight-k">Prestazioni &amp; Accessibilità</span>
-              <span class="highlight-v">Tempi di caricamento fulminei, massima leggibilità su mobile e percorso guidato alla prenotazione della visita.</span>
+              <h2 class="user-display-name">Caius</h2>
+              <span class="user-sub">Sviluppatore Software Senior</span>
             </div>
           </div>
+          <span class="badge-status-pill">Disponibile &bull; Italia / Remoto</span>
         </div>
-      </div>
-    </section>
 
-    <!-- OLTRE IL CODICE: PASSIONI & SIDE PROJECTS -->
-    <section id="passioni" class="section-block">
-      <div class="content-container">
-        <div class="section-tag">03 // OLTRE IL TERMINALE</div>
-        <h2 class="section-title">Cosa mi muove fuori dal lavoro</h2>
-        <p class="section-subtitle">
-          Credo che i migliori sviluppatori siano persone curiose e poliedriche. Le passioni fuori dallo schermo arricchiscono il modo in cui affronto le sfide tecniche.
+        <p class="body-lead">
+          Costruisco software concreto, affidabile e senza complessità inutile.
         </p>
 
-        <div class="interests-grid">
-          <!-- Beach Volley -->
-          <div class="interest-card">
-            <div class="interest-icon">🏐</div>
-            <h4>Maestro di Beach Volley</h4>
+        <p class="body-p">
+          Ho maturato un percorso solido nello sviluppo web full-stack lavorando su backend e frontend con <strong>JavaScript</strong> e <strong>PHP</strong>. Negli ultimi tre anni mi sono dedicato allo sviluppo su <strong>sistemi enterprise SAP</strong>, unendo la flessibilità del web moderno al rigore e alla sicurezza richiesti dai processi aziendali critici.
+        </p>
+
+        <div class="window-actions-bar">
+          <button class="os-inline-btn" data-open-target="win-contatti">Contattami</button>
+          <button class="os-inline-btn secondary" data-open-target="win-percorso">Vedi il mio percorso &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         FINESTRA 2: PERCORSO E LAVORO
+         ===================================================================== -->
+    <div id="win-percorso" class="os-window" style="top: 70px; left: 240px; width: 660px;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">📁</span>
+          <span class="window-title-text">Percorso_e_Competenze — Explorer</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h3 class="window-section-title">Tecnologia, metodo e concretezza</h3>
+        <p class="body-p">
+          La mia forza è fare da <strong>ponte tra due mondi</strong> che spesso non comunicano:
+        </p>
+
+        <div class="os-columns-grid">
+          <div class="os-card-box">
+            <div class="card-tag tag-web">Web Full-Stack</div>
+            <h4>Backend &amp; Frontend</h4>
             <p>
-              Insegnare sulla sabbia mi allena ogni giorno al coaching, alla comunicazione chiara, alla pazienza e alla capacità di tirare fuori il meglio dalle persone sotto pressione.
+              Anni di sviluppo su applicazioni web modulari in <strong>PHP</strong> e interfacce utente dinamiche in <strong>JavaScript</strong>. Focus costante su velocità di esecuzione, codice manutenibile e database ben strutturati.
             </p>
           </div>
 
-          <!-- DIY & Maker -->
-          <div class="interest-card">
-            <div class="interest-icon">🛠️</div>
-            <h4>Cultura DIY &amp; Maker</h4>
+          <div class="os-card-box">
+            <div class="card-tag tag-sap">Enterprise Core</div>
+            <h4>I Sistemi SAP (3 Anni)</h4>
             <p>
-              Adoro sporcarmi le mani: costruire, riparare, progettare oggetti fisici e collegare sensori al mondo digitale. La soddisfazione di creare qualcosa di tangibile da zero.
-            </p>
-          </div>
-
-          <!-- Crypto & Finanza -->
-          <div class="interest-card">
-            <div class="interest-icon">📊</div>
-            <h4>Crypto &amp; Finanza Personale</h4>
-            <p>
-              Studio mercati finanziari, gestione del rischio, finanza decentralizzata e tecnologia blockchain. L'analisi quantitativa e la protezione del capitale richiedono la stessa disciplina del buon codice.
-            </p>
-          </div>
-
-          <!-- AI & Nuove Frontiere -->
-          <div class="interest-card">
-            <div class="interest-icon">🤖</div>
-            <h4>Frontiere AI &amp; Automazioni</h4>
-            <p>
-              Seguo attivamente gli ultimi trend in fatto di intelligenza artificiale generativa, modelli LLM e agenti autonomi, testando costantemente come integrare questi strumenti per moltiplicare la produttività.
+              Esperienza quotidiana su architetture gestionali complesse. Sviluppo orientato alla consistenza dei dati, integrazione transazionale, affidabilità e rispetto delle logiche di business aziendali.
             </p>
           </div>
         </div>
+
+        <div class="callout-box">
+          <strong>Perché fa la differenza?</strong> 
+          Posso realizzare un'applicazione web moderna e intuitiva capace di dialogare senza attriti con i sistemi informativi aziendali più articolati.
+        </div>
       </div>
-    </section>
+    </div>
 
-    <!-- DUE CHIACCHIERE / CONTATTO -->
-    <section id="contatti" class="section-block section-contact">
-      <div class="content-container">
-        <div class="contact-card">
-          <div class="contact-header">
-            <span class="section-tag">[ METTIAMOCI IN CONTATTO ]</span>
-            <h2 class="contact-title">Hai un progetto o vuoi fare due chiacchiere?</h2>
-            <p class="contact-desc">
-              Che tu abbia bisogno di sviluppare un'applicazione da zero, migliorare la presenza online della tua attività, integrare sistemi complessi o semplicemente scambiare opinioni sul mondo tech e sportivo, scrivimi pure.
-            </p>
+    <!-- =====================================================================
+         FINESTRA 3: PROGETTI & LAVORI (LETIZIA ZUNARELLI)
+         ===================================================================== -->
+    <div id="win-progetti" class="os-window" style="top: 110px; left: 320px; width: 680px;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">🌐</span>
+          <span class="window-title-text">Progetto_Zunarelli.app — Case Study</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <div class="project-header-row">
+          <div>
+            <span class="project-pill">PROGETTO REALE &bull; SVILUPPO &amp; SEO</span>
+            <h3 class="project-headline">Studio Nutrizionale Dott.ssa Letizia Zunarelli</h3>
+            <span class="project-location">Bologna, Valsamoggia, Vignola</span>
           </div>
+          <a href="https://letiziazunarelli.it/#home" target="_blank" rel="noopener noreferrer" class="link-live-btn">
+            Apri sito live &nearr;
+          </a>
+        </div>
 
-          <div class="contact-buttons">
-            <button id="copy-email-btn" class="btn btn-primary" data-email="caiusp@users.noreply.github.com">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span class="btn-text">Copia indirizzo email</span>
-            </button>
+        <p class="body-p">
+          Ho curato la realizzazione completa della presenza web dello studio nutrizionale, con l'obiettivo di offrire un'esperienza accogliente e chiara ai pazienti e di massimizzare il posizionamento sui motori di ricerca a livello territoriale.
+        </p>
 
-            <a href="mailto:caiusp@users.noreply.github.com" class="btn btn-outline">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-              </svg>
-              <span>Invia una mail</span>
-            </a>
-
-            <a href="https://github.com/caiusp" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
+        <div class="os-features-list">
+          <div class="feature-row">
+            <span class="feature-k">Sviluppo da Zero:</span>
+            <span class="feature-v">Architettura leggera e reattiva, ottimizzata per smartphone, con percorsi rapidi verso i contatti WhatsApp e telefonici.</span>
+          </div>
+          <div class="feature-row">
+            <span class="feature-k">SEO &amp; Posizionamento Locale:</span>
+            <span class="feature-v">Strategia di visibilità organica mirata alle aree di Bologna, Valsamoggia e Vignola, con schema markup per studi medici.</span>
+          </div>
+          <div class="feature-row">
+            <span class="feature-k">Prestazioni:</span>
+            <span class="feature-v">Punteggi elevati sui Core Web Vitals e caricamento istantaneo senza plugin pesanti o codice superfluo.</span>
           </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
 
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="content-container footer-content">
-      <div class="footer-left">
-        <span class="footer-copy">&copy; <span id="year-placeholder">2026</span> Caius</span>
-        <span class="footer-divider">&bull;</span>
-        <span class="footer-sub">Sviluppato con passione e artigianalità</span>
+    <!-- =====================================================================
+         FINESTRA 4: PASSIONI ED EXTRA-LAVORO
+         ===================================================================== -->
+    <div id="win-passioni" class="os-window" style="top: 150px; left: 200px; width: 640px;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">⚡</span>
+          <span class="window-title-text">Oltre_il_Codice — Interessi &amp; Passioni</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
       </div>
-      <div class="footer-right">
-        <a href="#home" class="back-to-top">Torna in cima &uarr;</a>
+      <div class="window-body">
+        <h3 class="window-section-title">Cosa mi muove fuori dal terminale</h3>
+        <p class="body-p">
+          La curiosità e le attività sul campo arricchiscono il modo in cui affronto le sfide quotidiane:
+        </p>
+
+        <div class="passioni-grid">
+          <div class="passione-item">
+            <div class="p-icon">🏐</div>
+            <div>
+              <strong>Maestro di Beach Volley</strong>
+              <p>Allenare sulla sabbia mi insegna ogni giorno la comunicazione chiara, l'ascolto, la pazienza e l'energia di squadra.</p>
+            </div>
+          </div>
+
+          <div class="passione-item">
+            <div class="p-icon">🛠️</div>
+            <div>
+              <strong>Cultura DIY &amp; Maker</strong>
+              <p>Progettare oggetti fisici, assemblare, riparare e far dialogare sensori col software: costruire qualcosa di tangibile da zero.</p>
+            </div>
+          </div>
+
+          <div class="passione-item">
+            <div class="p-icon">📈</div>
+            <div>
+              <strong>Crypto &amp; Finanza Personale</strong>
+              <p>Studio dei mercati, finanza decentralizzata e gestione del rischio: richiedono la stessa disciplina e rigore del buon codice.</p>
+            </div>
+          </div>
+
+          <div class="passione-item">
+            <div class="p-icon">🤖</div>
+            <div>
+              <strong>Frontiere AI &amp; Agenti</strong>
+              <p>Sperimentazione costante con modelli LLM e flussi agentici moderni per automatizzare attività e moltiplicare i risultati.</p>
+            </div>
+          </div>
+        </div>
       </div>
+    </div>
+
+    <!-- =====================================================================
+         FINESTRA 5: DUE CHIACCHIERE (CONTATTI)
+         ===================================================================== -->
+    <div id="win-contatti" class="os-window" style="top: 180px; left: 280px; width: 620px;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">✉️</span>
+          <span class="window-title-text">Due_Chiacchiere.msg — Mail Client</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h3 class="contact-card-title">Hai un progetto o vuoi fare due chiacchiere?</h3>
+        <p class="body-p">
+          Che tu abbia bisogno di sviluppare un applicativo da zero, dare visibilità online alla tua attività, creare integrazioni con gestionali aziendali o semplicemente scambiare opinioni su tech e sport, scrivimi pure.
+        </p>
+
+        <div class="contact-actions-row">
+          <button id="copy-email-btn" class="os-primary-btn" data-email="caiusp@users.noreply.github.com">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span class="btn-text">Copia Indirizzo Email</span>
+          </button>
+
+          <a href="mailto:caiusp@users.noreply.github.com" class="os-secondary-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Invia Email</span>
+          </a>
+
+          <a href="https://github.com/caiusp" target="_blank" rel="noopener noreferrer" class="os-ghost-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         FINESTRA 6: CESTINO (EASTER EGG)
+         ===================================================================== -->
+    <div id="win-trash" class="os-window" style="top: 220px; left: 360px; width: 480px; display: none;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">🗑️</span>
+          <span class="window-title-text">Cestino — File Eliminati</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <p class="body-p" style="font-size: 0.9rem; color: #a1a1aa;">File ripuliti con successo da questo sito:</p>
+        <ul class="trash-list">
+          <li>❌ <code>template_viola_ai_slop_con_sfumature.zip</code></li>
+          <li>❌ <code>finto_terminale_hacker_stile_matrix.exe</code></li>
+          <li>❌ <code>schede_fluttuanti_generiche_a_3_colonne.sketch</code></li>
+        </ul>
+        <p class="body-p" style="margin-top: 14px; font-size: 0.85rem; color: #22c55e;">
+          &check; Spazio liberato per soluzioni reali, progetti concreti e codice artigianale.
+        </p>
+      </div>
+    </div>
+
+  </div> <!-- /desktop-workspace -->
+
+  <!-- =======================================================================
+       TASKBAR DI SISTEMA (IN BASSO)
+       ======================================================================= -->
+  <footer class="os-taskbar">
+    <div class="taskbar-left">
+      <button id="start-menu-btn" class="start-button">
+        <span class="start-icon">❖</span>
+        <span class="start-text">CaiusOS</span>
+      </button>
+
+      <!-- App aperte / minimizzate sulla taskbar -->
+      <div id="taskbar-apps" class="taskbar-apps-list">
+        <!-- Generati dinamicamente o sincronizzati -->
+      </div>
+    </div>
+
+    <div class="taskbar-right">
+      <div class="system-status-pill">
+        <span class="status-pulse-dot"></span>
+        <span class="status-text">Pronto per collaborazioni</span>
+      </div>
+      <div class="system-clock" id="taskbar-clock">12:00</div>
     </div>
   </footer>
+
+  <!-- MENU START A COMPARSA -->
+  <div id="start-menu" class="start-popup">
+    <div class="start-popup-header">
+      <div class="start-avatar">CP</div>
+      <div>
+        <strong>Caius</strong>
+        <div class="start-sub">Senior Full-Stack &amp; SAP Dev</div>
+      </div>
+    </div>
+    <div class="start-popup-items">
+      <button class="start-item" data-window-target="win-bio">📄 Chi Sono</button>
+      <button class="start-item" data-window-target="win-percorso">📁 Percorso &amp; Competenze</button>
+      <button class="start-item" data-window-target="win-progetti">🌐 Progetto Zunarelli</button>
+      <button class="start-item" data-window-target="win-passioni">⚡ Oltre il Codice</button>
+      <button class="start-item" data-window-target="win-contatti">✉️ Due Chiacchiere</button>
+      <hr class="start-divider">
+      <button class="start-item" id="btn-show-all-windows">🗂️ Mostra tutte le finestre</button>
+    </div>
+  </div>
 
   <!-- Toast Notifica Copia -->
   <div id="toast" class="toast" role="alert" aria-live="polite">

@@ -1,30 +1,37 @@
-# caiusp.github.io // Biglietto da Visita Digitale
+# CaiusOS // Portfolio Personale Desktop Web
 
-> Biglietto da visita editoriale ed essenziale per **Caius**: Sviluppatore Software Senior con esperienza solida nello sviluppo web (JavaScript, PHP) e sui sistemi enterprise SAP.
-
----
-
-## 🎯 Visione & Design
-
-- **Stile Biglietto da Visita**: Diretto, compatto, senza sovrastrutture o finti terminali "hacker".
-- **Linguaggio Umano & Naturale**: Scritto interamente in italiano, focalizzato sul valore concreto e sulla collaborazione professionale.
-- **Tipografia & Spazi**: Ispirato al design editoriale contemporaneo, ad altissima leggibilità sia da desktop che da smartphone.
-- **Zero Dipendenze**: HTML semantico, CSS moderno e poche righe di JavaScript puro. Nessun framework pesante, caricamento istantaneo (Lighthouse 100/100).
+> Sistema Operativo Web personale per **Caius**: Sviluppatore Software Senior (Web JS/PHP + Enterprise SAP), maestro di beach volley, maker e appassionato di finanza/AI.
 
 ---
 
-## 📂 Struttura File
+## 🖥️ Caratteristiche del Design (Desktop OS)
+
+- **Finestre Desktop Operative**: Finestre trascinabili con barra del titolo e **pulsanti di controllo in alto a destra** (Riduci a icona `_`, Ingrandisci `□`, Chiudi `✕`).
+- **Icone Desktop & Menu Start**: Accesso rapido alle sezioni cliccando sulle icone del desktop o dal menu *CaiusOS* nella taskbar in basso.
+- **Taskbar Interattiva**: Mostra le app aperte, sincronizza lo stato (minimizzato/attivo), indicatore di disponibilità e orologio di sistema.
+- **Contenuti Autentici & Umani**:
+  - `Chi_Sono.txt`: Presentazione da dev senior, approccio concreto e pragmatico.
+  - `Percorso_e_Lavoro`: Il connubio tra web full-stack (JS/PHP) e sistemi critici enterprise SAP.
+  - `Progetto_Zunarelli.app`: Caso studio reale con link live, sviluppo da zero e posizionamento SEO locale.
+  - `Oltre_il_Codice`: Passione per il beach volley da maestro, cultura DIY/Maker, crypto/finanza e AI trends.
+  - `Due_Chiacchiere.msg`: Modulo di contatto amichevole e immediato (copia email con feedback, mailto, GitHub).
+  - `Cestino`: Easter egg che mostra i file AI-slop eliminati.
+- **Reattività Mobile**: Su schermi piccoli (< 768px), le finestre si adattano fluidamente a schermo intero mantenendo i pulsanti di controllo.
+
+---
+
+## 📂 Struttura del Repository
 
 ```text
 caiusp-portfolio/
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml    # Deploy automatico su GitHub Pages ad ogni push
+│       └── deploy.yml    # Pipeline CI/CD automatica su GitHub Pages
 ├── css/
-│   └── style.css         # Stile grafico editoriale sobrio
+│   └── style.css         # Stile grafico desktop OS moderno e scuro
 ├── js/
-│   └── main.js           # Funzionalità essenziali (copia rapida email, anno dinamico)
-├── index.html            # Il biglietto da visita digitale
+│   └── main.js           # Window manager (drag, minimizza, massimizza, taskbar)
+├── index.html            # Ambiente desktop e finestre
 └── README.md
 ```
 
@@ -32,14 +39,10 @@ caiusp-portfolio/
 
 ## 🚀 Pubblicazione su GitHub Pages
 
-Il repository locale è già configurato con l'identità personale:
-- `user.name`: `caiusp`
-- `user.email`: `caiusp@users.noreply.github.com`
-
-Per inviare le modifiche su GitHub:
+Per pubblicare sul tuo repository `caiusp.github.io`:
 
 ```bash
 git add .
-git commit -m "feat: nuovo biglietto da visita digitale sobrio ed editoriale"
+git commit -m "feat: desktop os style con finestre e pulsanti di chiusura in alto a destra"
 git push -u origin main
 ```
