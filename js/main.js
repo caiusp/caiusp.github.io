@@ -1,12 +1,13 @@
 /**
  * ==========================================================================
- * CAIUS // INTERAZIONI ESSENZIALI
+ * CAIUSP // INTERAZIONI ESSENZIALI
  * ==========================================================================
  */
 
 document.addEventListener("DOMContentLoaded", () => {
   setupCopyEmail();
   setupDynamicYear();
+  setupSmoothScroll();
 });
 
 function setupCopyEmail() {
@@ -19,24 +20,23 @@ function setupCopyEmail() {
 
   copyBtn.addEventListener("click", () => {
     navigator.clipboard.writeText(email).then(() => {
-      // Feedback sul pulsante
+      // Feedback immediato sul testo del pulsante
       if (btnText) {
         const originalText = btnText.textContent;
-        btnText.textContent = "Copiata!";
+        btnText.textContent = "Email copiata!";
         setTimeout(() => {
           btnText.textContent = originalText;
-        }, 2200);
+        }, 2400);
       }
 
-      // Mostra toast discreto
+      // Notifica toast
       if (toast) {
         toast.classList.add("show");
         setTimeout(() => {
           toast.classList.remove("show");
-        }, 2500);
+        }, 2600);
       }
     }).catch(() => {
-      // Fallback
       window.location.href = `mailto:${email}`;
     });
   });
@@ -47,4 +47,20 @@ function setupDynamicYear() {
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
+}
+
+function setupSmoothScroll() {
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+      const targetId = this.getAttribute("href");
+      if (targetId === "#") return;
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        e.preventDefault();
+        targetElement.scrollIntoView({
+          behavior: "smooth"
+        });
+      }
+    });
+  });
 }
