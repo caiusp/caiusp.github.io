@@ -75,6 +75,17 @@
         <span class="icon-label">Due_Chiacchiere.msg</span>
       </div>
 
+      <div class="desktop-icon" data-window-target="win-ai-projects">
+        <div class="icon-graphic icon-ai-vault">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            <circle cx="12" cy="16" r="1.5" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <span class="icon-label">Progetti_AI_NDA.vault</span>
+      </div>
+
       <div class="desktop-icon" data-window-target="win-trash">
         <div class="icon-graphic icon-trash">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -329,7 +340,99 @@
     </div>
 
     <!-- =====================================================================
-         FINESTRA 6: CESTINO (EASTER EGG)
+         FINESTRA 6: PROGETTI AI RISERVATI (PROTETTA DA LOGIN / NDA)
+         ===================================================================== -->
+    <div id="win-ai-projects" class="os-window" style="top: 130px; left: 340px; width: 630px; display: none;">
+      <div class="window-titlebar">
+        <div class="window-title-left">
+          <span class="window-icon">🔒</span>
+          <span class="window-title-text">Progetti_AI_Riservati.vault — Accesso Protetto (NDA)</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn win-min" title="Riduci a icona">&minus;</button>
+          <button class="win-btn win-max" title="Ingrandisci">&#9633;</button>
+          <button class="win-btn win-close" title="Chiudi">&times;</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <div class="security-banner">
+          <div class="security-badge-pill">
+            <span class="security-dot"></span>
+            <span>LIVELLO DI SICUREZZA 3 // ACCESSO SOTTO NDA</span>
+          </div>
+          <span class="security-node-id">CLUSTER: AI-AGENT-NODE-09</span>
+        </div>
+
+        <h3 class="window-section-title">Architetture AI &amp; Agenti Autonomi</h3>
+        <p class="body-p">
+          Questa partizione riservata contiene benchmark prestazionali, codice sorgente e architetture di <strong>agenti decisionali autonomi, pipeline RAG avanzate e modelli predittivi su misura</strong> sviluppati per clienti enterprise e partner industriali.
+        </p>
+
+        <div class="nda-notice-box">
+          <div class="nda-icon">🛡️</div>
+          <div>
+            <strong>Accesso Riservato — Vincolo di Non Divulgazione (NDA)</strong>
+            <p>I repository e i dati operativi sono protetti da accordi contrattuali di segretezza. La consultazione è riservata ai possessori di credenziali di sessione dedicate.</p>
+          </div>
+        </div>
+
+        <!-- FORM DI AUTENTICAZIONE FITTIZIA -->
+        <form id="ai-vault-form" class="ai-login-form" onsubmit="return false;">
+          <div class="form-group">
+            <label for="ai-user-input" class="form-label">ID Partner / Username Autorizzato</label>
+            <div class="input-wrapper">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="input-icon">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <input type="text" id="ai-user-input" class="os-input-field" placeholder="es. partner_enterprise_id o email autorizzata" autocomplete="off" spellcheck="false">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ai-pass-input" class="form-label">Token di Sicurezza / Chiave di Sessione</label>
+            <div class="input-wrapper">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="input-icon">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <input type="password" id="ai-pass-input" class="os-input-field" placeholder="••••••••••••••••" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="form-actions-row">
+            <button type="submit" id="btn-submit-ai-auth" class="os-primary-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span class="auth-btn-label">Autentica Sessione</span>
+            </button>
+            <button type="button" class="os-secondary-btn" data-open-target="win-contatti">
+              <span>Richiedi Token / Demo NDA</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- AREA RISPOSTA / ERRORE CRITTOGRAFICO -->
+        <div id="ai-auth-feedback" class="auth-feedback-box" style="display: none;">
+          <div class="auth-feedback-header">
+            <span class="auth-status-icon">⛔</span>
+            <strong id="auth-feedback-title">ACCESSO NEGATO // CODICE 403-NDA</strong>
+          </div>
+          <p id="auth-feedback-msg" class="auth-feedback-text">
+            Credenziali non riconosciute o autorizzazione scaduta per questo cluster. Per accedere ai casi studio e alle demo riservate sotto accordo di riservatezza, contatta direttamente Caius.
+          </p>
+          <div class="auth-feedback-footer">
+            <span class="crypto-meta">CRITTOGRAFIA: AES-GCM-256 &bull; NODO SICURO</span>
+            <button class="os-inline-btn" data-open-target="win-contatti">Richiedi credenziali di accesso &rarr;</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         FINESTRA 7: CESTINO (EASTER EGG)
          ===================================================================== -->
     <div id="win-trash" class="os-window" style="top: 220px; left: 360px; width: 480px; display: none;">
       <div class="window-titlebar">
@@ -396,6 +499,7 @@
       <button class="start-item" data-window-target="win-bio">📄 Chi Sono</button>
       <button class="start-item" data-window-target="win-percorso">📁 Percorso &amp; Competenze</button>
       <button class="start-item" data-window-target="win-progetti">🌐 Progetto Zunarelli</button>
+      <button class="start-item" data-window-target="win-ai-projects">🔒 Progetti AI (Riservati NDA)</button>
       <button class="start-item" data-window-target="win-passioni">⚡ Oltre il Codice</button>
       <button class="start-item" data-window-target="win-contatti">✉️ Due Chiacchiere</button>
       <hr class="start-divider">

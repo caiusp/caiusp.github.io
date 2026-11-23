@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initTaskbarClock();
   initStartMenu();
   initClipboardActions();
+  initAIVaultAuth();
 });
 
 let highestZIndex = 100;
@@ -327,5 +328,63 @@ function initClipboardActions() {
     }).catch(() => {
       window.location.href = `mailto:${email}`;
     });
+  });
+}
+
+/* --------------------------------------------------------------------------
+ * 8. AUTENTICAZIONE FITTIZIA VAULT PROGETTI AI (NDA)
+ * -------------------------------------------------------------------------- */
+function initAIVaultAuth() {
+  const form = document.getElementById("ai-vault-form");
+  const userInput = document.getElementById("ai-user-input");
+  const passInput = document.getElementById("ai-pass-input");
+  const submitBtn = document.getElementById("btn-submit-ai-auth");
+  const feedbackBox = document.getElementById("ai-auth-feedback");
+  const feedbackTitle = document.getElementById("auth-feedback-title");
+  const feedbackMsg = document.getElementById("auth-feedback-msg");
+  const winAIBody = document.querySelector("#win-ai-projects .window-body");
+
+  if (!form || !submitBtn || !feedbackBox) return;
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const userVal = userInput ? userInput.value.trim().toLowerCase() : "";
+    const passVal = passInput ? passInput.value.trim().toLowerCase() : "";
+
+    // Simula caricamento di verifica crittografica
+    const labelSpan = submitBtn.querySelector(".auth-btn-label");
+    const originalLabel = labelSpan ? labelSpan.textContent : "Autentica Sessione";
+    
+    submitBtn.disabled = true;
+    if (labelSpan) labelSpan.textContent = "Verifica crittografica in corso...";
+    feedbackBox.style.display = "none";
+
+    setTimeout(() => {
+      submitBtn.disabled = false;
+      if (labelSpan) labelSpan.textContent = originalLabel;
+
+      feedbackBox.style.display = "flex";
+
+      // Piccola personalizzazione simpatica su tentativi comuni
+      if (userVal.includes("caius") || passVal.includes("caius") || passVal.includes("admin") || passVal.includes("root")) {
+        feedbackTitle.textContent = "TENTATIVO DI OVERRIDE RILEVATO // SESSIONE BLOCCATA";
+        feedbackMsg.textContent = "Tentativo di bypass amministrativo registrato 😉. Per accedere ai repository e ai benchmark dei progetti AI sviluppati sotto vincolo di riservatezza (NDA), inviami una richiesta formale via email.";
+      } else if (userVal.includes("demo") || passVal.includes("demo") || userVal.includes("guest") || passVal.includes("test")) {
+        feedbackTitle.textContent = "ID DEMO NON ATTIVO // CLUSTER PROTETTO";
+        feedbackMsg.textContent = "La sandbox dimostrativa pubblica è attualmente sospesa per aggiornamenti di sicurezza. Se sei un'azienda o un potenziale partner interessato ai modelli AI proprietari, contattami per una sessione guidata.";
+      } else {
+        feedbackTitle.textContent = "ACCESSO NEGATO // CODICE ERRORE 403-NDA";
+        feedbackMsg.textContent = "Credenziali non autorizzate o token di sessione non valido sul nodo AI-AGENT-NODE-09. I progetti AI proprietari sono soggetti a rigorosi accordi di non divulgazione (NDA). Contatta direttamente Caius per richiedere una chiave temporanea.";
+      }
+
+      // Scrolla in basso per rendere visibile il messaggio
+      if (winAIBody) {
+        winAIBody.scrollTo({
+          top: winAIBody.scrollHeight,
+          behavior: "smooth"
+        });
+      }
+    }, 750);
   });
 }
