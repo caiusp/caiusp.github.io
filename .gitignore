@@ -1,0 +1,7 @@
+# File interni di contesto agente (non pubblicare su GitHub Pages)
+AGENTS.md
+
+# Archivi e file di sistema
+*.zip
+.DS_Store
+Thumbs.db
